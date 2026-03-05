@@ -3,14 +3,15 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Beauty House 73 - Premier beauty salon and aesthetic clinic in Kennington, London. Hair, nails, makeup, laser treatments, and more.">
-    <title>Beauty House 73 | Beauty Salon & Aesthetic Clinic | London</title>
+    <meta name="description" content="Barbie Perm by Visage Beauty - Premium lash lift and beauty treatments from Japan. Located at Bond Street Station, London.">
+    <title>Barbie Perm by Visage Beauty | London | Japanese Lash Lift</title>
     <link rel="icon" type="image/svg+xml" href="favicon.svg">
     <link rel="alternate icon" href="favicon.ico">
     <link rel="stylesheet" href="styles.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <script src="translations.js"></script>
 </head>
 <body>
     <!-- Navigation -->
@@ -18,8 +19,7 @@
         <div class="container">
             <div class="nav-content">
                 <div class="logo">
-                    <span class="logo-number">73</span>
-                    <span class="logo-text">BEAUTY HOUSE</span>
+                    <span class="logo-text">VISAGE BEAUTY</span>
                 </div>
                 <button class="menu-toggle" aria-label="Toggle menu">
                     <span></span>
@@ -27,12 +27,12 @@
                     <span></span>
                 </button>
                 <ul class="nav-menu">
-                    <li><a href="#home">Home</a></li>
-                    <li><a href="#services">Services</a></li>
-                    <li><a href="#about">About</a></li>
-                    <li><a href="#team">Team</a></li>
-                    <li><a href="#contact">Contact</a></li>
-                    <li><a href="#booking" class="btn-booking">Book Now</a></li>
+                    <li><a href="#home" data-i18n="nav.home">Home</a></li>
+                    <li><a href="#services" data-i18n="nav.services">Services</a></li>
+                    <li><a href="#about" data-i18n="nav.about">About</a></li>
+                    <li><a href="#team" data-i18n="nav.team">Team</a></li>
+                    <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+                    <li><a href="#booking" class="btn-booking" data-i18n="nav.bookNow">Book Now</a></li>
                 </ul>
             </div>
         </div>
@@ -40,37 +40,35 @@
 
     <!-- Hero Section -->
     <section id="home" class="hero">
-        <video class="hero-video" autoplay muted loop playsinline>
-            <source src="hero.mp4" type="video/mp4">
-        </video>
+        <img class="hero-image" src="hero.jpg" alt="Barbie Perm by Visage Beauty">
         <div class="hero-overlay"></div>
         <div class="container">
             <div class="hero-content">
-                <h1 class="hero-title">Beauty House 73</h1>
-                <p class="hero-subtitle">Premier Beauty Salon & Aesthetic Clinic</p>
-                <p class="hero-description">Experience luxury beauty treatments in the heart of Kennington, London</p>
+                <h1 class="hero-title">Barbie Perm</h1>
+                <p class="hero-subtitle" data-i18n="hero.subtitle">by Visage Beauty</p>
+                <p class="hero-description" data-i18n="hero.description"></p>
                 <div class="hero-stats">
                     <div class="stat">
                         <div class="stat-value-wrapper">
-                            <span class="stat-number" data-target="5.0">0</span>
+                            <span class="stat-number" data-target="386">0</span>
                         </div>
-                        <span class="stat-label">Rating</span>
+                        <span class="stat-label" data-i18n="hero.posts">Posts</span>
                     </div>
                     <div class="stat">
                         <div class="stat-value-wrapper">
-                            <span class="stat-number" data-target="421">0</span>
-                            <span class="stat-suffix">+</span>
+                            <span class="stat-number" data-target="10.6">0</span>
+                            <span class="stat-suffix">K</span>
                         </div>
-                        <span class="stat-label">Reviews</span>
+                        <span class="stat-label" data-i18n="hero.followers">Followers</span>
                     </div>
                     <div class="stat">
                         <div class="stat-value-wrapper">
-                            <span class="stat-number" data-target="211">0</span>
+                            <span class="stat-number" data-target="275">0</span>
                         </div>
-                        <span class="stat-label">Services</span>
+                        <span class="stat-label" data-i18n="hero.following">Following</span>
                     </div>
                 </div>
-                <a href="#booking" class="btn-primary">Book Your Appointment</a>
+                <a href="https://wa.me/447487593042" target="_blank" class="btn-primary" data-i18n="hero.bookAppointment">Appointment & Enquiry 📲</a>
             </div>
         </div>
     </section>
@@ -78,32 +76,10 @@
     <!-- Services Section -->
     <section id="services" class="services">
         <div class="container">
-            <h2 class="section-title">Our Services</h2>
-            <p class="section-subtitle">Comprehensive beauty and wellness treatments</p>
+            <h2 class="section-title" data-i18n="services.title">Our Services</h2>
+            <p class="section-subtitle" data-i18n="services.subtitle">Comprehensive beauty and wellness treatments</p>
             
             <div class="services-grid">
-                <div class="service-card">
-                    <div class="service-icon">
-                        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <path d="M12 3C10.9 3 10 3.9 10 5V7H8C6.9 7 6 7.9 6 9V19C6 20.1 6.9 21 8 21H16C17.1 21 18 20.1 18 19V9C18 7.9 17.1 7 16 7H14V5C14 3.9 13.1 3 12 3ZM12 5C12.55 5 13 5.45 13 6V7H11V6C11 5.45 11.45 5 12 5ZM8 9H16V19H8V9Z" fill="currentColor"/>
-                            <path d="M9 11H15V13H9V11ZM9 15H13V17H9V15Z" fill="currentColor"/>
-                            <path d="M7 4L9 6L11 4M13 4L15 6L17 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" fill="none"/>
-                        </svg>
-                    </div>
-                    <h3>Hair Services</h3>
-                    <p>Cutting, coloring, highlights, balayage, treatments, and styling</p>
-                </div>
-                <div class="service-card">
-                    <div class="service-icon">
-                        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <path d="M8 4C7.45 4 7 4.45 7 5V6H5C3.9 6 3 6.9 3 8V18C3 19.1 3.9 20 5 20H19C20.1 20 21 19.1 21 18V8C21 6.9 20.1 6 19 6H17V5C17 4.45 16.55 4 16 4C15.45 4 15 4.45 15 5V6H9V5C9 4.45 8.55 4 8 4ZM5 8H19V18H5V8Z" fill="currentColor"/>
-                            <path d="M7 10H9V12H7V10ZM11 10H13V12H11V10ZM15 10H17V12H15V10ZM7 14H9V16H7V14ZM11 14H13V16H11V14ZM15 14H17V16H15V14Z" fill="currentColor"/>
-                            <path d="M6 3L8 5L10 3M14 3L16 5L18 3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" fill="none"/>
-                        </svg>
-                    </div>
-                    <h3>Nail Care</h3>
-                    <p>Manicures, pedicures, gel nails, and nail art</p>
-                </div>
                 <div class="service-card">
                     <div class="service-icon">
                         <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -114,72 +90,44 @@
                             <path d="M5 11L7 13L9 11M15 11L17 13L19 11" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" fill="none"/>
                         </svg>
                     </div>
-                    <h3>Brows & Lashes</h3>
-                    <p>Eyebrow shaping, lash extensions, and tinting</p>
+                    <h3 data-i18n="services.barbiePerm.title">Barbie Perm</h3>
+                    <p data-i18n="services.barbiePerm.desc">Lash lift treatment from Japan. Natural, long-lasting curled lashes</p>
                 </div>
                 <div class="service-card">
                     <div class="service-icon">
                         <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
                             <path d="M12 2C6.48 2 2 6.48 2 12C2 17.52 6.48 22 12 22C17.52 22 22 17.52 22 12C22 6.48 17.52 2 12 2Z" fill="currentColor" opacity="0.1"/>
+                            <path d="M8 12C8 12 9 14 12 14C15 14 16 12 16 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/>
+                            <path d="M10 8L12 10L14 8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+                            <path d="M9 11L11 13L13 11" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+                        </svg>
+                    </div>
+                    <h3 data-i18n="services.lipBlush.title">Lip Blush</h3>
+                    <p data-i18n="services.lipBlush.desc">Semi-permanent lip color enhancement for natural, long-lasting beauty</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
                             <ellipse cx="9" cy="10" rx="1.5" ry="2" fill="currentColor"/>
                             <ellipse cx="15" cy="10" rx="1.5" ry="2" fill="currentColor"/>
                             <path d="M8 13C8 13 9 15 12 15C15 15 16 13 16 13" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/>
-                            <path d="M10 6L12 8L14 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" fill="none"/>
-                            <path d="M6 8L8 10L10 8M14 8L16 10L18 8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+                            <path d="M6 8L8 10L10 8M14 8L16 10L18 8" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/>
                         </svg>
                     </div>
-                    <h3>Makeup</h3>
-                    <p>Professional makeup application and permanent makeup</p>
+                    <h3 data-i18n="services.brows.title">Semi-Permanent Brow</h3>
+                    <p data-i18n="services.brows.desc">Eyebrow microblading and shaping for perfectly defined brows</p>
                 </div>
                 <div class="service-card">
                     <div class="service-icon">
                         <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <path d="M12 2L2 7L12 12L22 7L12 2Z" fill="currentColor" opacity="0.3"/>
-                            <path d="M2 17L12 22L22 17V12L12 17L2 12V17Z" fill="currentColor"/>
-                            <path d="M12 6L6 9L12 12L18 9L12 6Z" fill="currentColor" opacity="0.5"/>
-                            <path d="M6 15L12 18L18 15V12L12 15L6 12V15Z" fill="currentColor" opacity="0.7"/>
+                            <circle cx="12" cy="12" r="8" fill="currentColor" opacity="0.1"/>
+                            <circle cx="9" cy="10" r="1.5" fill="currentColor"/>
+                            <circle cx="15" cy="10" r="1.5" fill="currentColor"/>
+                            <path d="M8 13C8 13 9 15 12 15C15 15 16 13 16 13" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/>
                         </svg>
                     </div>
-                    <h3>Laser Treatments</h3>
-                    <p>Laser hair removal, tattoo removal, and Candela Frax 1550</p>
-                </div>
-                <div class="service-card">
-                    <div class="service-icon">
-                        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <circle cx="12" cy="10" r="4" fill="currentColor" opacity="0.2"/>
-                            <ellipse cx="9" cy="10" rx="1.5" ry="2" fill="currentColor"/>
-                            <ellipse cx="15" cy="10" rx="1.5" ry="2" fill="currentColor"/>
-                            <path d="M8 14C8 14 9 16 12 16C15 16 16 14 16 14" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/>
-                            <path d="M10 6L12 8L14 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" fill="none"/>
-                            <circle cx="12" cy="8" r="1" fill="currentColor"/>
-                        </svg>
-                    </div>
-                    <h3>Aesthetic Treatments</h3>
-                    <p>Botox, fillers, RF microneedling, and skincare</p>
-                </div>
-                <div class="service-card">
-                    <div class="service-icon">
-                        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <path d="M12 2C6.48 2 2 6.48 2 12C2 17.52 6.48 22 12 22C17.52 22 22 17.52 22 12C22 6.48 17.52 2 12 2Z" fill="currentColor" opacity="0.1"/>
-                            <path d="M8 8C8 8 9 10 10 10C11 10 12 8 12 8C12 8 13 10 14 10C15 10 16 8 16 8" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/>
-                            <path d="M7 14L9 16L11 14M13 14L15 16L17 14" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/>
-                            <path d="M10 18L12 20L14 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/>
-                            <circle cx="12" cy="12" r="2" fill="currentColor" opacity="0.3"/>
-                        </svg>
-                    </div>
-                    <h3>Body Treatments</h3>
-                    <p>Massages, Endospheres therapy, and body recovery</p>
-                </div>
-                <div class="service-card">
-                    <div class="service-icon">
-                        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <path d="M12 2C6.48 2 2 6.48 2 12C2 17.52 6.48 22 12 22C17.52 22 22 17.52 22 12C22 6.48 17.52 2 12 2Z" fill="currentColor" opacity="0.1"/>
-                            <path d="M12 6C8.69 6 6 8.69 6 12C6 15.31 8.69 18 12 18C15.31 18 18 15.31 18 12C18 8.69 15.31 6 12 6Z" fill="currentColor" opacity="0.2"/>
-                            <path d="M9 9L11 11L13 9M8 12L10 14L12 12L14 14L16 12M10 15L12 17L14 15" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-                        </svg>
-                    </div>
-                    <h3>Organic & Vegan</h3>
-                    <p>All treatments use organic and vegan products</p>
+                    <h3 data-i18n="services.facial.title">Facial</h3>
+                    <p data-i18n="services.facial.desc">Rejuvenating facial treatments for glowing, healthy skin</p>
                 </div>
             </div>
         </div>
@@ -190,25 +138,25 @@
         <div class="container">
             <div class="about-content">
                 <div class="about-text">
-                    <h2 class="section-title">About Beauty House 73</h2>
-                    <p>Beauty House 73 is a haven for those seeking a comprehensive range of beauty treatments, from advanced cosmetic procedures to relaxing massages. With a commitment to using only organic and vegan products, this salon ensures a pampering experience that aligns with environmentally conscious values.</p>
-                    <p>Guests can enjoy a variety of amenities, including a sauna and swimming pool, creating a tranquil retreat in the heart of London.</p>
+                    <h2 class="section-title" data-i18n="about.title">About Visage Beauty</h2>
+                    <p data-i18n="about.text1">Visage Beauty specializes in premium beauty treatments, featuring the exclusive Barbie Perm lash lift from Japan. Our expert team brings Japanese beauty techniques to London, offering natural and long-lasting results.</p>
+                    <p data-i18n="about.text2">Located at Bond Street Station, we provide a range of services including lash lifts, lip blush, semi-permanent brows, and facial treatments. Experience the art of Japanese beauty in the heart of London.</p>
                     <div class="features">
                         <div class="feature">
-                            <span class="feature-icon">✓</span>
-                            <span>Organic & Vegan Products</span>
+                            <span class="feature-icon">♡</span>
+                            <span data-i18n="about.feature1">#BarbiePerm from JAPAN</span>
                         </div>
                         <div class="feature">
-                            <span class="feature-icon">✓</span>
-                            <span>Sauna & Swimming Pool</span>
+                            <span class="feature-icon">♡</span>
+                            <span data-i18n="about.feature2">At Bond Street Station</span>
                         </div>
                         <div class="feature">
-                            <span class="feature-icon">✓</span>
-                            <span>Expert Team of Professionals</span>
+                            <span class="feature-icon">♡</span>
+                            <span data-i18n="about.feature3">London & HK</span>
                         </div>
                         <div class="feature">
-                            <span class="feature-icon">✓</span>
-                            <span>5.0 Star Rating</span>
+                            <span class="feature-icon">♡</span>
+                            <span data-i18n="about.feature4">Expert Beauty Professionals</span>
                         </div>
                     </div>
                 </div>
@@ -219,13 +167,13 @@
     <!-- Team Section -->
     <section id="team" class="team">
         <div class="container">
-            <h2 class="section-title">Our Expert Team</h2>
-            <p class="section-subtitle">Meet our skilled professionals</p>
+            <h2 class="section-title" data-i18n="team.title">Client Reviews</h2>
+            <p class="section-subtitle" data-i18n="team.subtitle">5 Stars - See what our clients say</p>
             <div class="team-grid">
                 <div class="team-member">
-                    <div class="member-avatar">N</div>
-                    <h3>Natalia</h3>
-                    <p>Top Hair Expert</p>
+                    <div class="member-avatar">⭐</div>
+                    <h3 data-i18n="team.review1.title">First Visit</h3>
+                    <p data-i18n="team.review1.text">"This was my first visit to Visage Beauty for a Barbie Perm Lash Lift, and I absolutely loved it."</p>
                     <span class="rating">
                         <svg viewBox="0 0 24 24" fill="currentColor" style="width: 16px; height: 16px; display: inline-block; vertical-align: middle; margin-right: 4px;">
                             <path d="M12 2L15.09 8.26L22 9L15.09 9.74L12 16L8.91 9.74L2 9L8.91 8.26L12 2Z"/>
@@ -234,31 +182,9 @@
                     </span>
                 </div>
                 <div class="team-member">
-                    <div class="member-avatar">N</div>
-                    <h3>Nadia</h3>
-                    <p>Stylist/Hairdresser/Colorist</p>
-                    <span class="rating">
-                        <svg viewBox="0 0 24 24" fill="currentColor" style="width: 16px; height: 16px; display: inline-block; vertical-align: middle; margin-right: 4px;">
-                            <path d="M12 2L15.09 8.26L22 9L15.09 9.74L12 16L8.91 9.74L2 9L8.91 8.26L12 2Z"/>
-                        </svg>
-                        4.9
-                    </span>
-                </div>
-                <div class="team-member">
-                    <div class="member-avatar">Y</div>
-                    <h3>Yuliia</h3>
-                    <p>Nail Technician</p>
-                    <span class="rating">
-                        <svg viewBox="0 0 24 24" fill="currentColor" style="width: 16px; height: 16px; display: inline-block; vertical-align: middle; margin-right: 4px;">
-                            <path d="M12 2L15.09 8.26L22 9L15.09 9.74L12 16L8.91 9.74L2 9L8.91 8.26L12 2Z"/>
-                        </svg>
-                        4.9
-                    </span>
-                </div>
-                <div class="team-member">
-                    <div class="member-avatar">C</div>
-                    <h3>DR. Christina</h3>
-                    <p>Beauty Therapist</p>
+                    <div class="member-avatar">⭐</div>
+                    <h3 data-i18n="team.review2.title">Amazing Results</h3>
+                    <p data-i18n="team.review2.text">"The Barbie Perm treatment gave me natural, long-lasting curled lashes. Highly recommend!"</p>
                     <span class="rating">
                         <svg viewBox="0 0 24 24" fill="currentColor" style="width: 16px; height: 16px; display: inline-block; vertical-align: middle; margin-right: 4px;">
                             <path d="M12 2L15.09 8.26L22 9L15.09 9.74L12 16L8.91 9.74L2 9L8.91 8.26L12 2Z"/>
@@ -267,20 +193,9 @@
                     </span>
                 </div>
                 <div class="team-member">
-                    <div class="member-avatar">A</div>
-                    <h3>DR. ALA</h3>
-                    <p>Beauty Therapist</p>
-                    <span class="rating">
-                        <svg viewBox="0 0 24 24" fill="currentColor" style="width: 16px; height: 16px; display: inline-block; vertical-align: middle; margin-right: 4px;">
-                            <path d="M12 2L15.09 8.26L22 9L15.09 9.74L12 16L8.91 9.74L2 9L8.91 8.26L12 2Z"/>
-                        </svg>
-                        5.0
-                    </span>
-                </div>
-                <div class="team-member">
-                    <div class="member-avatar">E</div>
-                    <h3>Evgeniya</h3>
-                    <p>Permanent Makeup Specialist</p>
+                    <div class="member-avatar">⭐</div>
+                    <h3 data-i18n="team.review3.title">Professional Service</h3>
+                    <p data-i18n="team.review3.text">"Professional team and excellent service. The Japanese products make all the difference."</p>
                     <span class="rating">
                         <svg viewBox="0 0 24 24" fill="currentColor" style="width: 16px; height: 16px; display: inline-block; vertical-align: middle; margin-right: 4px;">
                             <path d="M12 2L15.09 8.26L22 9L15.09 9.74L12 16L8.91 9.74L2 9L8.91 8.26L12 2Z"/>
@@ -297,7 +212,7 @@
         <div class="container">
             <div class="contact-content">
                 <div class="contact-info">
-                    <h2 class="section-title">Visit Us</h2>
+                    <h2 class="section-title" data-i18n="contact.visitUs">Visit Us</h2>
                     <div class="info-item">
                         <span class="info-icon">
                             <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -305,19 +220,19 @@
                             </svg>
                         </span>
                         <div>
-                            <strong>Address</strong>
-                            <p>2 Cleaver Street<br>Kennington, London, United Kingdom</p>
+                            <strong data-i18n="contact.address">Address</strong>
+                            <p data-i18n="contact.addressText"></p>
                         </div>
                     </div>
                     <div class="info-item">
                         <span class="info-icon">
                             <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                <path d="M6.62 10.79C8.06 13.62 10.38 15.94 13.21 17.38L15.41 15.18C15.69 14.9 16.08 14.82 16.43 14.93C17.55 15.3 18.75 15.5 20 15.5C20.55 15.5 21 15.95 21 16.5V20C21 20.55 20.55 21 20 21C10.61 21 3 13.39 3 4C3 3.45 3.45 3 4 3H7.5C8.05 3 8.5 3.45 8.5 4C8.5 5.25 8.7 6.45 9.07 7.57C9.18 7.92 9.1 8.31 8.82 8.59L6.62 10.79Z" fill="currentColor"/>
+                                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z" fill="currentColor"/>
                             </svg>
                         </span>
                         <div>
-                            <strong>Phone</strong>
-                            <p><a href="tel:+447355773904">+44 7355 773904</a></p>
+                            <strong data-i18n="contact.whatsapp">WhatsApp</strong>
+                            <p><a href="https://wa.me/447487593042" target="_blank">+44 7487 593042</a></p>
                         </div>
                     </div>
                     <div class="info-item">
@@ -327,20 +242,20 @@
                             </svg>
                         </span>
                         <div>
-                            <strong>Opening Hours</strong>
+                            <strong data-i18n="contact.openingHours">Opening Hours</strong>
                             <p>
-                                Monday - Friday: 10:00 AM - 7:00 PM<br>
-                                Saturday: 10:00 AM - 6:00 PM<br>
-                                Sunday: 12:00 PM - 6:00 PM
+                                <span data-i18n="contact.hours1">Monday - Friday: 10:00 AM - 7:00 PM</span><br>
+                                <span data-i18n="contact.hours2">Saturday: 10:00 AM - 6:00 PM</span><br>
+                                <span data-i18n="contact.hours3">Sunday: 12:00 PM - 6:00 PM</span>
                             </p>
                         </div>
                     </div>
                 </div>
                 <div id="booking" class="booking-section">
-                    <h2 class="section-title">Book Your Appointment</h2>
-                    <p class="section-subtitle">Schedule your beauty treatment today</p>
-                    <a href="https://www.fresha.com/a/beauty-house-73-london-london-2-cleaver-street-rn9clvhq?pId=1154661" target="_blank" class="btn-primary btn-large">Book Now on Fresha</a>
-                    <p class="booking-note">Instant confirmation • Pay by app</p>
+                    <h2 class="section-title" data-i18n="contact.bookTitle">Appointment & Enquiry</h2>
+                    <p class="section-subtitle" data-i18n="contact.bookSubtitle">Contact us via WhatsApp to book your treatment</p>
+                    <a href="https://wa.me/447487593042" target="_blank" class="btn-primary btn-large" data-i18n="contact.bookButton">WhatsApp Us</a>
+                    <p class="booking-note" data-i18n="contact.bookNote">Quick response • Easy booking</p>
                 </div>
             </div>
         </div>
@@ -349,17 +264,17 @@
     <!-- Map Section -->
     <section class="map-section">
         <div class="container">
-            <h2 class="section-title">Find Us</h2>
+            <h2 class="section-title" data-i18n="map.title">Find Us</h2>
             <div class="map-container">
                 <iframe 
-                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2486.5!2d-0.1234!3d51.4877!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x487604b4c8b8b8b9%3A0x8b8b8b8b8b8b8b8b!2s2%20Cleaver%20St%2C%20London%20SE11%204DB%2C%20UK!5e0!3m2!1sen!2suk!4v1234567890123!5m2!1sen!2suk" 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2483.5!2d-0.1496!3d51.5154!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x48760532743b0d51%3A0x1f8e3a8b3c8b8b8b!2sBond%20Street%2C%20London%2C%20UK!5e0!3m2!1sen!2suk!4v1234567890123!5m2!1sen!2suk" 
                     width="100%" 
                     height="450" 
                     style="border:0;" 
                     allowfullscreen="" 
                     loading="lazy" 
                     referrerpolicy="no-referrer-when-downgrade"
-                    title="Beauty House 73 Location - 2 Cleaver Street, Kennington, London">
+                    title="Visage Beauty Location - Bond Street Station, London">
                 </iframe>
             </div>
         </div>
@@ -371,35 +286,34 @@
             <div class="footer-content">
                 <div class="footer-section">
                     <div class="logo">
-                        <span class="logo-number">73</span>
-                        <span class="logo-text">BEAUTY HOUSE</span>
+                        <span class="logo-text">VISAGE BEAUTY</span>
                     </div>
-                    <p>Premier beauty salon and aesthetic clinic in Kennington, London</p>
+                    <p data-i18n="footer.description">Barbie Perm by Visage Beauty - Japanese beauty treatments in London</p>
                 </div>
                 <div class="footer-section">
-                    <h4>Quick Links</h4>
+                    <h4 data-i18n="footer.quickLinks">Quick Links</h4>
                     <ul>
-                        <li><a href="#home">Home</a></li>
-                        <li><a href="#services">Services</a></li>
-                        <li><a href="#about">About</a></li>
-                        <li><a href="#team">Team</a></li>
-                        <li><a href="#contact">Contact</a></li>
+                        <li><a href="#home" data-i18n="nav.home">Home</a></li>
+                        <li><a href="#services" data-i18n="nav.services">Services</a></li>
+                        <li><a href="#about" data-i18n="nav.about">About</a></li>
+                        <li><a href="#team" data-i18n="nav.team">Team</a></li>
+                        <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
                     </ul>
                 </div>
                 <div class="footer-section">
-                    <h4>Contact</h4>
-                    <p>2 Cleaver Street, Kennington<br>London, United Kingdom</p>
-                    <p><a href="tel:+447355773904">+44 7355 773904</a></p>
+                    <h4 data-i18n="contact.contact">Contact</h4>
+                    <p data-i18n="footer.address">At Bond Street Station<br>London, United Kingdom</p>
+                    <p><a href="https://wa.me/447487593042" target="_blank">WhatsApp: +44 7487 593042</a></p>
                 </div>
                 <div class="footer-section">
-                    <h4>Follow Us</h4>
+                    <h4 data-i18n="footer.followUs">Follow Us</h4>
                     <div class="social-links">
-                        <a href="https://www.instagram.com/beauty_house_73_london" target="_blank" aria-label="Instagram">Instagram</a>
+                        <a href="https://www.instagram.com/visage.beauty.london" target="_blank" aria-label="Instagram">Instagram</a>
                     </div>
                 </div>
             </div>
             <div class="footer-bottom">
-                <p>&copy; 2026 Beauty House 73. All rights reserved.</p>
+                <p>&copy; 2026 Visage Beauty. All rights reserved.</p>
             </div>
         </div>
     </footer>

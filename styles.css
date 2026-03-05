@@ -6,19 +6,22 @@
 }
 
 :root {
-    --primary-color: #e8b4c8;
-    --primary-dark: #d49fb8;
-    --primary-light: #f5e1ea;
-    --secondary-color: #2d2d2d;
-    --accent-color: #c8a2c4;
+    --primary-color: #ffb3d9;
+    --primary-dark: #ff99cc;
+    --primary-light: #ffe6f2;
+    --secondary-color: #333333;
+    --accent-color: #ffccdd;
     --text-color: #2d2d2d;
-    --text-light: #666;
-    --bg-light: #fef9fb;
+    --text-light: #888888;
+    --bg-light: #fffafc;
     --bg-white: #ffffff;
-    --border-color: #f0e0e8;
-    --shadow: 0 4px 20px rgba(232, 180, 200, 0.15);
-    --shadow-hover: 0 8px 30px rgba(232, 180, 200, 0.25);
-    --gradient: linear-gradient(135deg, #f5e1ea 0%, #e8b4c8 50%, #d49fb8 100%);
+    --border-color: #f5e6ed;
+    --shadow: 0 2px 16px rgba(255, 179, 217, 0.12);
+    --shadow-hover: 0 4px 24px rgba(255, 179, 217, 0.2);
+    --gradient: linear-gradient(135deg, #ffe6f2 0%, #ffb3d9 50%, #ff99cc 100%);
+    --korean-pink: #ffb3d9;
+    --korean-beige: #faf5f0;
+    --korean-soft: #fff8f5;
 }
 
 html {
@@ -26,11 +29,12 @@ html {
 }
 
 body {
-    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: 'Noto Sans KR', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
     color: var(--text-color);
-    line-height: 1.6;
+    line-height: 1.8;
     overflow-x: hidden;
     word-wrap: break-word;
+    background: var(--korean-soft);
 }
 
 .container {
@@ -66,17 +70,12 @@ body {
     font-weight: 600;
 }
 
-.logo-number {
-    font-size: 2rem;
-    font-weight: 700;
-    color: var(--primary-color);
-    font-family: 'Playfair Display', serif;
-}
-
 .logo-text {
-    font-size: 0.9rem;
-    letter-spacing: 2px;
+    font-size: 1.1rem;
+    letter-spacing: 3px;
     color: var(--secondary-color);
+    font-weight: 500;
+    font-family: 'Noto Sans KR', sans-serif;
 }
 
 .nav-menu {
@@ -129,6 +128,40 @@ body {
     transition: all 0.3s ease;
 }
 
+.lang-switcher {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    margin-left: 1rem;
+}
+
+.lang-btn {
+    background: none;
+    border: none;
+    color: var(--text-color);
+    font-weight: 600;
+    font-size: 0.9rem;
+    cursor: pointer;
+    padding: 0.3rem 0.5rem;
+    transition: all 0.3s ease;
+    border-radius: 3px;
+}
+
+.lang-btn:hover {
+    color: var(--primary-color);
+    background: var(--primary-light);
+}
+
+.lang-btn.active {
+    color: var(--primary-color);
+    background: var(--primary-light);
+}
+
+.lang-separator {
+    color: var(--text-light);
+    font-weight: 300;
+}
+
 /* Hero Section */
 .hero {
     position: relative;
@@ -143,7 +176,7 @@ body {
     overflow: hidden;
 }
 
-.hero-video {
+.hero-image {
     position: absolute;
     top: 0;
     left: 0;
@@ -151,7 +184,7 @@ body {
     height: 100%;
     object-fit: cover;
     z-index: 0;
-    filter: brightness(0.4);
+    filter: brightness(0.75);
 }
 
 .hero-overlay {
@@ -160,7 +193,7 @@ body {
     left: 0;
     right: 0;
     bottom: 0;
-    background: linear-gradient(135deg, rgba(0, 0, 0, 0.5) 0%, rgba(0, 0, 0, 0.7) 100%);
+    background: linear-gradient(135deg, rgba(0, 0, 0, 0.2) 0%, rgba(0, 0, 0, 0.3) 100%);
     z-index: 1;
 }
 
@@ -173,36 +206,36 @@ body {
 }
 
 .hero-title {
-    font-family: 'Playfair Display', serif;
-    font-size: clamp(2.5rem, 5vw, 4.5rem);
-    font-weight: 700;
+    font-family: 'Noto Sans KR', sans-serif;
+    font-size: clamp(3rem, 6vw, 5rem);
+    font-weight: 300;
     margin-bottom: 1rem;
-    background: linear-gradient(135deg, #ffffff 0%, #f5e1ea 50%, #e8b4c8 100%);
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    background-clip: text;
-    line-height: 1.2;
-    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
-    filter: drop-shadow(0 2px 10px rgba(0, 0, 0, 0.5));
+    color: #ffffff;
+    line-height: 1.3;
+    text-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+    letter-spacing: 2px;
 }
 
 .hero-subtitle {
-    font-size: clamp(1.2rem, 2.5vw, 1.5rem);
-    font-weight: 300;
-    margin-bottom: 1rem;
-    color: rgba(255, 255, 255, 0.95);
-    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
-    letter-spacing: 1px;
+    font-size: clamp(1.1rem, 2.2vw, 1.3rem);
+    font-weight: 400;
+    margin-bottom: 1.5rem;
+    color: rgba(255, 255, 255, 0.98);
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.4);
+    letter-spacing: 1.5px;
+    font-family: 'Noto Sans KR', sans-serif;
 }
 
 .hero-description {
-    font-size: clamp(1rem, 2vw, 1.1rem);
+    font-size: clamp(0.95rem, 1.8vw, 1.05rem);
     margin-bottom: 3rem;
     color: rgba(255, 255, 255, 0.95);
-    max-width: 600px;
+    max-width: 650px;
     margin-left: auto;
     margin-right: auto;
-    text-shadow: 0 2px 6px rgba(0, 0, 0, 0.5);
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+    line-height: 1.8;
+    white-space: pre-line;
 }
 
 .hero-stats {
@@ -229,10 +262,10 @@ body {
 
 .stat-number {
     font-size: clamp(2rem, 4vw, 2.5rem);
-    font-weight: 700;
-    color: var(--primary-color);
-    font-family: 'Playfair Display', serif;
-    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+    font-weight: 400;
+    color: #ffffff;
+    font-family: 'Noto Sans KR', sans-serif;
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.4);
     display: inline-block;
     line-height: 1;
 }
@@ -247,11 +280,11 @@ body {
 
 .stat-suffix {
     font-size: clamp(2rem, 4vw, 2.5rem);
-    font-weight: 700;
-    color: var(--primary-color);
-    font-family: 'Playfair Display', serif;
+    font-weight: 400;
+    color: #ffffff;
+    font-family: 'Noto Sans KR', sans-serif;
     margin-left: 2px;
-    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.4);
     display: inline-block;
     line-height: 1;
     vertical-align: baseline;
@@ -261,20 +294,22 @@ body {
     display: inline-block;
     background: var(--primary-color);
     color: var(--bg-white);
-    padding: 1rem 2.5rem;
+    padding: 1.1rem 2.8rem;
     text-decoration: none;
-    border-radius: 30px;
-    font-weight: 600;
+    border-radius: 50px;
+    font-weight: 500;
     transition: all 0.3s ease;
-    font-size: 1.1rem;
+    font-size: 1rem;
     white-space: nowrap;
-    box-shadow: 0 4px 20px rgba(232, 180, 200, 0.4), 0 2px 10px rgba(0, 0, 0, 0.3);
+    box-shadow: 0 4px 20px rgba(255, 179, 217, 0.35);
+    letter-spacing: 0.5px;
+    font-family: 'Noto Sans KR', sans-serif;
 }
 
 .btn-primary:hover {
     background: var(--primary-dark);
-    transform: translateY(-2px);
-    box-shadow: 0 6px 30px rgba(232, 180, 200, 0.5), 0 4px 15px rgba(0, 0, 0, 0.4);
+    transform: translateY(-3px);
+    box-shadow: 0 6px 30px rgba(255, 179, 217, 0.45);
 }
 
 .btn-large {
@@ -288,12 +323,14 @@ section {
 }
 
 .section-title {
-    font-family: 'Playfair Display', serif;
-    font-size: clamp(2rem, 4vw, 2.5rem);
+    font-family: 'Noto Sans KR', sans-serif;
+    font-size: clamp(1.8rem, 3.5vw, 2.3rem);
     text-align: center;
     margin-bottom: 1rem;
     color: var(--secondary-color);
-    line-height: 1.3;
+    line-height: 1.4;
+    font-weight: 400;
+    letter-spacing: 1px;
 }
 
 .section-subtitle {
@@ -308,7 +345,7 @@ section {
 
 /* Services Section */
 .services {
-    background: var(--bg-light);
+    background: var(--korean-soft);
 }
 
 .services-grid {
@@ -320,20 +357,22 @@ section {
 
 .service-card {
     background: var(--bg-white);
-    padding: 2.5rem 2rem;
-    border-radius: 20px;
+    padding: 2.8rem 2.2rem;
+    border-radius: 24px;
     text-align: center;
-    transition: all 0.3s ease;
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
     box-shadow: var(--shadow);
     border: 1px solid var(--border-color);
     word-wrap: break-word;
     overflow: hidden;
+    backdrop-filter: blur(10px);
 }
 
 .service-card:hover {
-    transform: translateY(-8px);
+    transform: translateY(-10px);
     box-shadow: var(--shadow-hover);
     border-color: var(--primary-light);
+    background: var(--korean-soft);
 }
 
 .service-icon {
@@ -352,23 +391,27 @@ section {
 }
 
 .service-card h3 {
-    font-size: 1.3rem;
-    margin-bottom: 0.8rem;
+    font-size: 1.25rem;
+    margin-bottom: 1rem;
     color: var(--secondary-color);
-    font-weight: 600;
-    line-height: 1.3;
+    font-weight: 500;
+    line-height: 1.4;
+    font-family: 'Noto Sans KR', sans-serif;
+    letter-spacing: 0.5px;
 }
 
 .service-card p {
     color: var(--text-light);
-    font-size: 0.95rem;
-    line-height: 1.6;
+    font-size: 0.9rem;
+    line-height: 1.7;
     word-wrap: break-word;
+    font-weight: 300;
 }
 
 /* About Section */
 .about {
     background: var(--bg-white);
+    padding: 6rem 0;
 }
 
 .about-content {
@@ -377,11 +420,12 @@ section {
 }
 
 .about-text p {
-    font-size: clamp(1rem, 2vw, 1.1rem);
+    font-size: clamp(0.95rem, 1.9vw, 1.05rem);
     color: var(--text-light);
-    margin-bottom: 1.5rem;
-    line-height: 1.8;
+    margin-bottom: 1.8rem;
+    line-height: 1.9;
     word-wrap: break-word;
+    font-weight: 300;
 }
 
 .features {
@@ -395,25 +439,31 @@ section {
     display: flex;
     align-items: center;
     gap: 1rem;
-    padding: 1.2rem;
-    background: var(--bg-light);
-    border-radius: 15px;
+    padding: 1.4rem;
+    background: var(--korean-soft);
+    border-radius: 20px;
     border: 1px solid var(--border-color);
     word-wrap: break-word;
+    transition: all 0.3s ease;
+}
+
+.feature:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--shadow);
 }
 
 .feature-icon {
-    width: 35px;
-    height: 35px;
+    width: 40px;
+    height: 40px;
     background: var(--primary-color);
     color: var(--bg-white);
     border-radius: 50%;
     display: flex;
     align-items: center;
     justify-content: center;
-    font-weight: bold;
+    font-weight: 400;
     flex-shrink: 0;
-    font-size: 1.2rem;
+    font-size: 1.3rem;
 }
 
 .feature span:last-child {
@@ -422,7 +472,7 @@ section {
 
 /* Team Section */
 .team {
-    background: var(--bg-light);
+    background: var(--bg-white);
 }
 
 .team-grid {
@@ -434,51 +484,57 @@ section {
 
 .team-member {
     background: var(--bg-white);
-    padding: 2rem;
-    border-radius: 20px;
+    padding: 2.5rem 2rem;
+    border-radius: 24px;
     text-align: center;
-    transition: all 0.3s ease;
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
     box-shadow: var(--shadow);
     border: 1px solid var(--border-color);
     word-wrap: break-word;
     overflow: hidden;
+    backdrop-filter: blur(10px);
 }
 
 .team-member:hover {
-    transform: translateY(-8px);
+    transform: translateY(-10px);
     box-shadow: var(--shadow-hover);
     border-color: var(--primary-light);
+    background: var(--korean-soft);
 }
 
 .member-avatar {
-    width: 90px;
-    height: 90px;
+    width: 100px;
+    height: 100px;
     border-radius: 50%;
     background: var(--gradient);
     color: var(--bg-white);
     display: flex;
     align-items: center;
     justify-content: center;
-    font-size: 2.2rem;
-    font-weight: bold;
+    font-size: 2.5rem;
+    font-weight: 400;
     margin: 0 auto 1.5rem;
     box-shadow: var(--shadow);
 }
 
 .team-member h3 {
-    font-size: 1.2rem;
-    margin-bottom: 0.5rem;
+    font-size: 1.15rem;
+    margin-bottom: 0.8rem;
     color: var(--secondary-color);
-    font-weight: 600;
-    line-height: 1.3;
+    font-weight: 500;
+    line-height: 1.4;
+    font-family: 'Noto Sans KR', sans-serif;
+    letter-spacing: 0.3px;
 }
 
 .team-member p {
     color: var(--text-light);
     font-size: 0.9rem;
-    margin-bottom: 0.8rem;
-    line-height: 1.5;
+    margin-bottom: 1rem;
+    line-height: 1.7;
     word-wrap: break-word;
+    font-weight: 300;
+    font-style: italic;
 }
 
 .rating {
@@ -498,6 +554,7 @@ section {
 /* Contact Section */
 .contact {
     background: var(--bg-white);
+    padding: 6rem 0;
 }
 
 .contact-content {
@@ -563,10 +620,11 @@ section {
     display: flex;
     flex-direction: column;
     justify-content: center;
-    background: var(--bg-light);
-    border-radius: 20px;
+    background: var(--korean-soft);
+    border-radius: 24px;
     border: 1px solid var(--border-color);
-    padding: 3rem 2rem;
+    padding: 3.5rem 2.5rem;
+    box-shadow: var(--shadow);
 }
 
 .booking-note {
@@ -577,13 +635,13 @@ section {
 
 /* Map Section */
 .map-section {
-    background: var(--bg-light);
+    background: var(--korean-soft);
     padding: 5rem 0;
 }
 
 .map-container {
     margin-top: 3rem;
-    border-radius: 20px;
+    border-radius: 24px;
     overflow: hidden;
     box-shadow: var(--shadow);
     border: 1px solid var(--border-color);
@@ -598,9 +656,9 @@ section {
 
 /* Footer */
 .footer {
-    background: var(--secondary-color);
+    background: linear-gradient(135deg, #2d2d2d 0%, #1a1a1a 100%);
     color: var(--bg-white);
-    padding: 3rem 0 1rem;
+    padding: 3.5rem 0 1.5rem;
 }
 
 .footer-content {
@@ -656,12 +714,9 @@ section {
     margin-bottom: 1rem;
 }
 
-.footer .logo-number {
-    color: var(--primary-color);
-}
-
 .footer .logo-text {
     color: var(--bg-white);
+    font-weight: 500;
 }
 
 /* Responsive Design */
@@ -686,6 +741,13 @@ section {
 
     .nav-menu.active {
         left: 0;
+    }
+    
+    .lang-switcher {
+        margin-left: 0;
+        margin-top: 0.5rem;
+        padding-top: 0.5rem;
+        border-top: 1px solid var(--border-color);
     }
 
     .hero-stats {
